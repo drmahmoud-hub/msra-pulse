@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>MSRA Pulse — CPS &amp; PD Exam Prep</title>
+  <meta name="description" content="Offline-ready MSRA revision app with CPS &amp; PD practice questions, timed mock exams, spaced-repetition flashcards, NICE/GMC guidelines, and study planner." />
+  <meta name="theme-color" content="#126e75" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="MSRA Pulse" />
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="apple-touch-icon" href="./icon-192.png" />
+  <link rel="icon" type="image/png" href="./icon-192.png" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Desktop Sidebar -->
+    <aside class="sidebar" aria-label="Main navigation">
+      <div class="brand">
+        <div class="brand-mark">
+          <img src="./icon-192.png" alt="MSRA Pulse logo" />
+        </div>
+        <div>
+          <div class="brand-title">MSRA Pulse</div>
+          <div class="brand-sub">CPS &amp; PD Exam Prep</div>
+        </div>
+      </div>
+
+      <nav class="nav-list" id="desktop-nav"></nav>
+
+      <div class="sidebar-footer">
+        <button class="btn btn-secondary btn-sm hidden" id="install-btn" style="width:100%;">
+          Install App on Device
+        </button>
+        <div class="theme-row">
+          <span id="theme-label">Light mode</span>
+          <button class="btn btn-ghost btn-sm" id="theme-toggle" aria-label="Toggle theme">Switch</button>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Column -->
+    <div class="main-area">
+      <!-- Mobile Sticky Top Bar -->
+      <header class="mobile-header">
+        <div class="row" style="gap:9px;">
+          <div class="brand-mark" style="width:32px;height:32px;border-radius:9px;">
+            <img src="./icon-192.png" alt="MSRA Pulse logo" />
+          </div>
+          <div>
+            <div class="brand-title" style="font-size:15px;">MSRA Pulse</div>
+          </div>
+        </div>
+        <div class="row" style="gap:4px;">
+          <button class="btn btn-ghost btn-sm" id="mobile-install-btn" style="display:none;">Install</button>
+          <button class="btn btn-ghost btn-sm" id="mobile-theme-toggle" aria-label="Toggle theme">Dark</button>
+        </div>
+      </header>
+
+      <main class="content-wrap" id="app-content"></main>
+    </div>
+
+    <!-- Mobile Bottom Tab Bar -->
+    <nav class="bottom-nav" id="mobile-nav" aria-label="Mobile navigation"></nav>
+  </div>
+
+  <div id="modal-root"></div>
+  <div id="toast-root"></div>
+
+  <script src="./data.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
